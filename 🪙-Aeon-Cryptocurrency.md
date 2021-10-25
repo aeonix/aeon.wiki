@@ -2,8 +2,6 @@
 
 Aeon was annouced on BitcoinTalk forums in June of 2014 as a copy of Monero code and the genesis block was mined shortly thereafter. Since then, the Aeon codebase has intentionally been kept close to Monero's in order to benefit from the higher code reliability (due to the larger resources of peer reviewing available to Monero). Over time, Aeon has evolved a few critical differences such as size 3 ring signatures, asic-friendly mining, and omitting ring-ct proofs. As a direct result of this, Aeon serves as a unique alternative to Monero. All coins have been 100% proof-of-work mined with no coin sale, no ICO, no pre-mine, no tax etc.
 
-Latest aeonix release: **aeon-v0.14.1.0** (Chronos) Oct 25, 2020
-
 *   Full Node: [https://github.com/aeonix/aeon](https://github.com/aeonix/aeon)
 *   Block Explorer 1: [http://104.168.163.221/](http://104.168.163.221/)
 *   Block Explorer 2: [http://188.166.75.158/](http://188.166.75.158/)
